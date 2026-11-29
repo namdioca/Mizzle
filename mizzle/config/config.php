@@ -1,14 +1,15 @@
 <?php
-/**
- * Configurações gerais do Mizzle.
- * Cada valor de conexão pode ser sobrescrito por variável de ambiente.
- */
+// Carrega as credenciais locais (se existirem) antes dos padrões
+$dbLocal = __DIR__ . '/db.local.php';
+if (is_file($dbLocal)) {
+    require $dbLocal;
+}
 
-define('DB_HOST', getenv('MIZZLE_DB_HOST') ?: 'localhost');
-define('DB_PORT', getenv('MIZZLE_DB_PORT') ?: '3306');
-define('DB_NAME', getenv('MIZZLE_DB_NAME') ?: 'mizzle');
-define('DB_USER', getenv('MIZZLE_DB_USER') ?: 'root');
-define('DB_PASS', getenv('MIZZLE_DB_PASS') !== false ? getenv('MIZZLE_DB_PASS') : '');
+defined('DB_HOST') || define('DB_HOST', getenv('MIZZLE_DB_HOST') ?: 'localhost');
+defined('DB_PORT') || define('DB_PORT', getenv('MIZZLE_DB_PORT') ?: '3306');
+defined('DB_NAME') || define('DB_NAME', getenv('MIZZLE_DB_NAME') ?: 'mizzle');
+defined('DB_USER') || define('DB_USER', getenv('MIZZLE_DB_USER') ?: 'root');
+defined('DB_PASS') || define('DB_PASS', getenv('MIZZLE_DB_PASS') !== false ? getenv('MIZZLE_DB_PASS') : '');
 
 /** API de endereço (ViaCEP - resposta em JSON). */
 define('VIACEP_URL', getenv('MIZZLE_VIACEP_URL') ?: 'https://viacep.com.br/ws');
