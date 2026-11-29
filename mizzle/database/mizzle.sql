@@ -1,13 +1,3 @@
--- =====================================================================
--- Mizzle - banco de dados (MySQL 8 / MariaDB 10.4+)
--- Baseado no BancoDados/mizzle.sql do projeto original, com ajustes:
---   * removidos UNIQUE indevidos (ex.: um jogo por desenvolvedora, um pedido por usuário...)
---   * classificacao_etaria agora comporta "9-12"
---   * jogos ganhou codigo (id do games.json), imagem, cor, emoji, destaque e ativo
---   * usuarios ganhou is_admin e foto_perfil; categorias ganhou slug
---   * nova tabela enderecos (preenchida pela API de CEP)
--- =====================================================================
-
 CREATE TABLE IF NOT EXISTS usuarios (
     id_usuarios INT PRIMARY KEY AUTO_INCREMENT,
     nome_usuario VARCHAR(100) UNIQUE NOT NULL,
