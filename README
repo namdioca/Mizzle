@@ -32,7 +32,7 @@ Segurança implementada
 - Conferência de dono em pedidos, chamados e biblioteca
 - Contas banidas são desconectadas na hora
 
-## 🚀 Como rodar no seu computador
+Como rodar no seu computador
 
 1. Instale o [XAMPP](https://www.apachefriends.org/) e inicie **Apache** e **MySQL**.
 2. Copie o projeto para `C:\xampp\htdocs\mizzle`.
@@ -40,10 +40,7 @@ Segurança implementada
 4. (Opcional) Se o seu MySQL tiver usuário/senha diferentes do padrão, copie `config/db.local.example.php` para `config/db.local.php` e preencha os dados.
 5. Acesse `http://localhost/mizzle`.
 
-**Conta de administrador (apenas para teste):** `admin@mizzle.com` / `mizzle123`
-*(troque a senha em "Minha conta" ao publicar em um servidor real)*
-
-## 📁 Estrutura
+Estrutura
 
 ```
 config/        configurações e rotas
@@ -56,13 +53,12 @@ public/        CSS, JavaScript, imagens e uploads
 database/      script SQL do banco
 ```
 
-## ⚠️ Observações
+Observações
 
 - O pagamento é **apenas uma simulação**: nenhum dado de cartão é guardado e nenhuma cobrança real é feita.
 - Projeto criado para fins educacionais.
 
-## 👩‍💻 Autores
+Autores
 
-- [Nome 1](https://github.com/usuario1)
-- [Nome 2](https://github.com/usuario2)
-- [Nome 3](https://github.com/usuario3)
+- [Luísa Gomes]
+- [Yasmin Félix]
